@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "PSX Intelligence Pro",
+  "short_name": "PSX Pro",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#07583d",
+  "icons": [
+    {
+      "src": "psx-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
