@@ -171,4 +171,4 @@ async function scanSingle(){let s=el('symbol').value.trim().toUpperCase(),r=el('
  }
  detail=function(x){try{return dashboard(x)}catch(e){return originalDetail(x)}};
 })();
-</script></body></html>
+</script><script>if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js').catch(console.warn)}</script></body></html>
