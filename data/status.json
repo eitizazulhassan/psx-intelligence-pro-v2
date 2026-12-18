@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T23:41:23.695040+05:00",
-  "fresh_symbols": 512,
-  "total_symbols": 1082,
-  "retained_old_symbols": 7,
-  "failed_symbols": 570,
+  "generated_at": "2026-12-18T23:24:10.853429+05:00",
+  "fresh_symbols": 513,
+  "total_symbols": 1086,
+  "retained_old_symbols": 6,
+  "failed_symbols": 573,
   "latest_dates": [
+    "2026-12-18",
     "2026-12-17",
     "2026-12-16",
-    "2026-12-15",
     "2026-12-14",
     "2026-12-11"
   ]
