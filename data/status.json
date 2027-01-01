@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-01T01:45:59.246951+05:00",
-  "fresh_symbols": 512,
+  "generated_at": "2027-01-02T02:04:14.981804+05:00",
+  "fresh_symbols": 511,
   "total_symbols": 1049,
-  "retained_old_symbols": 8,
-  "failed_symbols": 537,
+  "retained_old_symbols": 9,
+  "failed_symbols": 538,
   "latest_dates": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-29",
-    "2026-12-28",
-    "2026-12-22"
+    "2026-12-28"
   ]
 }
